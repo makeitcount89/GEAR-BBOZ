@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:27:13.556425+10:30",
+  "generatedAt": "2026-12-02T09:42:03.666462+10:30",
   "meta": {
     "strategy": "Bi-weekly rolling GMMA k-NN (GEAR/BBOZ) with rule-based confirmation filters",
     "tickers": {
@@ -50,24 +50,24 @@
     "asOfSessionDate": "2026-12-01",
     "asOfTimestamp": "2026-12-01T13:30:00+10:30",
     "priceSource": "intraday_14:00",
-    "rawPrediction": "CASH",
+    "rawPrediction": "BBOZ",
     "recommendedAsset": "GEAR",
     "action": "HOLD",
     "currentlyHolding": "GEAR",
-    "confidence": 0.5271,
+    "confidence": 0.4233,
     "features": {
-      "shortGroupCompressionPct": 0.3563,
-      "longGroupSeparationPct": 0.008,
-      "priceVsShortGroupPct": 1.4859
+      "shortGroupCompressionPct": 0.1868,
+      "longGroupSeparationPct": 0.0284,
+      "priceVsShortGroupPct": 1.1934
     },
     "filters": {
       "trendAlignment": {
-        "pass": false,
+        "pass": true,
         "detail": "bearish"
       },
       "relativeStrength": {
         "pass": false,
-        "detail": "+1.25% vs required < 0%"
+        "detail": "+0.82% vs required < 0%"
       },
       "liquidity": {
         "pass": true,
@@ -75,12 +75,12 @@
       },
       "pullbackNotExtended": {
         "pass": true,
-        "detail": "+1.49% vs short EMA group"
+        "detail": "+1.19% vs short EMA group"
       }
     },
     "volatilityGuard": {
       "pass": false,
-      "detail": "price above its 10-day MA; 10-day MA below its 30-day MA; 1.02% realized 15-day vol (elevated vs its own 60-day baseline); price above its 30-day MA"
+      "detail": "price above its 10-day MA; 10-day MA below its 30-day MA; 1.04% realized 15-day vol (elevated vs its own 60-day baseline); price above its 30-day MA"
     },
     "lastPrices": {
       "GEAR": 37.48,
@@ -94,13 +94,13 @@
   },
   "portfolio": {
     "initialCapital": 500.0,
-    "currentValue": 457.17,
-    "totalReturnPct": -8.566,
+    "currentValue": 457.59,
+    "totalReturnPct": -8.4814,
     "totalTrades": 104,
-    "wins": 49,
-    "losses": 55,
+    "wins": 50,
+    "losses": 54,
     "cashSessions": 0,
-    "winRatePct": 47.12,
+    "winRatePct": 48.08,
     "currentStreak": {
       "type": "W",
       "length": 1
@@ -108,26 +108,26 @@
     "assetBreakdown": {
       "GEAR": {
         "trades": 47,
-        "wins": 20,
-        "losses": 27,
-        "winRatePct": 42.55,
-        "dollarPnl": 2.933,
-        "contributionPct": -6.85
+        "wins": 21,
+        "losses": 26,
+        "winRatePct": 44.68,
+        "dollarPnl": 2.9598,
+        "contributionPct": -6.98
       },
       "BBOZ": {
         "trades": 57,
         "wins": 29,
         "losses": 28,
         "winRatePct": 50.88,
-        "dollarPnl": -45.7628,
-        "contributionPct": 106.85
+        "dollarPnl": -45.3669,
+        "contributionPct": 106.98
       }
     },
     "buyHoldGearReturnPct": 10.8876,
     "beatBuyHoldGear": false,
-    "buyHoldAxjoReturnPct": 5.4024,
+    "buyHoldAxjoReturnPct": 4.5918,
     "beatBuyHoldAxjo": false,
-    "sharpeRatio": -0.237,
+    "sharpeRatio": -0.233,
     "maxDrawdownPct": 21.48
   },
   "ledger": [
@@ -177,7 +177,7 @@
       "allocatedAsset": "GEAR",
       "action": "FLIP",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.6235,
+      "rawConfidence": 0.6234,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -217,7 +217,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.6941,
+      "rawConfidence": 0.688,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -337,7 +337,7 @@
       "allocatedAsset": "GEAR",
       "action": "FLIP",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.6785,
+      "rawConfidence": 0.7185,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -577,7 +577,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.7416,
+      "rawConfidence": 0.7422,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -697,7 +697,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.6195,
+      "rawConfidence": 0.6199,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -897,7 +897,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.5952,
+      "rawConfidence": 0.7914,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -937,7 +937,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.553,
+      "rawConfidence": 0.5523,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -1217,7 +1217,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.6176,
+      "rawConfidence": 0.6175,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -1697,7 +1697,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5615,
+      "rawConfidence": 0.5616,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -1817,7 +1817,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.3546,
+      "rawConfidence": 0.3562,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2257,7 +2257,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5599,
+      "rawConfidence": 0.5638,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -2297,7 +2297,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.6492,
+      "rawConfidence": 0.6516,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -2377,7 +2377,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5079,
+      "rawConfidence": 0.508,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2457,7 +2457,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.7031,
+      "rawConfidence": 0.7047,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2537,7 +2537,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5836,
+      "rawConfidence": 0.5807,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2682,14 +2682,14 @@
       },
       "actualDirection": "FLAT",
       "predictionCorrect": false,
-      "gearPrice": 35.32,
-      "bbozPrice": 21.48,
-      "intervalReturnPct": -0.1131,
+      "gearPrice": 35.41,
+      "bbozPrice": 21.4,
+      "intervalReturnPct": 0.1414,
       "spreadCostPct": 0.0,
       "portfolioValueBefore": 427.1244,
-      "portfolioValueAfter": 426.6412,
-      "cumulativeReturnPct": -14.6718,
-      "priceSource": "intraday_14:00"
+      "portfolioValueAfter": 427.7283,
+      "cumulativeReturnPct": -14.4543,
+      "priceSource": "daily_close"
     },
     {
       "decisionDate": "2026-07-14",
@@ -2723,10 +2723,10 @@
       "actualDirection": "FLAT",
       "predictionCorrect": false,
       "gearPrice": 35.14,
-      "bbozPrice": 21.65,
-      "intervalReturnPct": -0.5096,
+      "bbozPrice": 21.63,
+      "intervalReturnPct": -0.7625,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 426.6412,
+      "portfolioValueBefore": 427.7283,
       "portfolioValueAfter": 424.4669,
       "cumulativeReturnPct": -15.1066,
       "priceSource": "intraday_14:00"
@@ -2736,8 +2736,8 @@
       "realizationDate": "2026-07-21",
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
-      "rawPrediction": "BBOZ",
-      "rawConfidence": 0.5936,
+      "rawPrediction": "GEAR",
+      "rawConfidence": 0.7013,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2764,11 +2764,11 @@
       "predictionCorrect": false,
       "gearPrice": 35.24,
       "bbozPrice": 21.56,
-      "intervalReturnPct": -0.4157,
+      "intervalReturnPct": -0.3236,
       "spreadCostPct": 0.4,
       "portfolioValueBefore": 424.4669,
-      "portfolioValueAfter": 421.0116,
-      "cumulativeReturnPct": -15.7977,
+      "portfolioValueAfter": 421.4009,
+      "cumulativeReturnPct": -15.7198,
       "priceSource": "intraday_14:00"
     },
     {
@@ -2777,7 +2777,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.4177,
+      "rawConfidence": 0.4175,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2806,9 +2806,9 @@
       "bbozPrice": 21.75,
       "intervalReturnPct": 0.8813,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 421.0116,
-      "portfolioValueAfter": 424.7218,
-      "cumulativeReturnPct": -15.0556,
+      "portfolioValueBefore": 421.4009,
+      "portfolioValueAfter": 425.1145,
+      "cumulativeReturnPct": -14.9771,
       "priceSource": "intraday_14:00"
     },
     {
@@ -2817,7 +2817,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.746,
+      "rawConfidence": 0.7353,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2846,9 +2846,9 @@
       "bbozPrice": 20.83,
       "intervalReturnPct": -4.2299,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 424.7218,
-      "portfolioValueAfter": 406.7565,
-      "cumulativeReturnPct": -18.6487,
+      "portfolioValueBefore": 425.1145,
+      "portfolioValueAfter": 407.1327,
+      "cumulativeReturnPct": -18.5735,
       "priceSource": "intraday_14:00"
     },
     {
@@ -2886,9 +2886,9 @@
       "bbozPrice": 20.6,
       "intervalReturnPct": 1.0953,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 406.7565,
-      "portfolioValueAfter": 409.5668,
-      "cumulativeReturnPct": -18.0866,
+      "portfolioValueBefore": 407.1327,
+      "portfolioValueAfter": 409.9455,
+      "cumulativeReturnPct": -18.0109,
       "priceSource": "intraday_14:00"
     },
     {
@@ -2926,9 +2926,9 @@
       "bbozPrice": 19.85,
       "intervalReturnPct": 3.4128,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 409.5668,
-      "portfolioValueAfter": 423.5445,
-      "cumulativeReturnPct": -15.2911,
+      "portfolioValueBefore": 409.9455,
+      "portfolioValueAfter": 423.9361,
+      "cumulativeReturnPct": -15.2128,
       "priceSource": "intraday_14:00"
     },
     {
@@ -2966,9 +2966,9 @@
       "bbozPrice": 19.18,
       "intervalReturnPct": 3.0121,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 423.5445,
-      "portfolioValueAfter": 436.3019,
-      "cumulativeReturnPct": -12.7396,
+      "portfolioValueBefore": 423.9361,
+      "portfolioValueAfter": 436.7053,
+      "cumulativeReturnPct": -12.6589,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3006,9 +3006,9 @@
       "bbozPrice": 19.14,
       "intervalReturnPct": -0.0763,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 436.3019,
-      "portfolioValueAfter": 435.969,
-      "cumulativeReturnPct": -12.8062,
+      "portfolioValueBefore": 436.7053,
+      "portfolioValueAfter": 436.3722,
+      "cumulativeReturnPct": -12.7256,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3046,9 +3046,9 @@
       "bbozPrice": 20.12,
       "intervalReturnPct": -3.8168,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 435.969,
-      "portfolioValueAfter": 419.329,
-      "cumulativeReturnPct": -16.1342,
+      "portfolioValueBefore": 436.3722,
+      "portfolioValueAfter": 419.7167,
+      "cumulativeReturnPct": -16.0567,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3057,7 +3057,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.4918,
+      "rawConfidence": 0.4917,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -3086,9 +3086,9 @@
       "bbozPrice": 20.23,
       "intervalReturnPct": 0.5467,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 419.329,
-      "portfolioValueAfter": 419.935,
-      "cumulativeReturnPct": -16.013,
+      "portfolioValueBefore": 419.7167,
+      "portfolioValueAfter": 420.3233,
+      "cumulativeReturnPct": -15.9353,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3097,7 +3097,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.6845,
+      "rawConfidence": 0.6846,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -3126,9 +3126,9 @@
       "bbozPrice": 20.3,
       "intervalReturnPct": 0.346,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 419.935,
-      "portfolioValueAfter": 421.3881,
-      "cumulativeReturnPct": -15.7224,
+      "portfolioValueBefore": 420.3233,
+      "portfolioValueAfter": 421.7777,
+      "cumulativeReturnPct": -15.6445,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3166,9 +3166,9 @@
       "bbozPrice": 19.79,
       "intervalReturnPct": -2.5123,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 421.3881,
-      "portfolioValueAfter": 410.8015,
-      "cumulativeReturnPct": -17.8397,
+      "portfolioValueBefore": 421.7777,
+      "portfolioValueAfter": 411.1814,
+      "cumulativeReturnPct": -17.7637,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3206,9 +3206,9 @@
       "bbozPrice": 20.15,
       "intervalReturnPct": -1.7407,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 410.8015,
-      "portfolioValueAfter": 402.036,
-      "cumulativeReturnPct": -19.5928,
+      "portfolioValueBefore": 411.1814,
+      "portfolioValueAfter": 402.4078,
+      "cumulativeReturnPct": -19.5184,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3246,9 +3246,9 @@
       "bbozPrice": 20.3,
       "intervalReturnPct": -0.5817,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 402.036,
-      "portfolioValueAfter": 399.6974,
-      "cumulativeReturnPct": -20.0605,
+      "portfolioValueBefore": 402.4078,
+      "portfolioValueAfter": 400.067,
+      "cumulativeReturnPct": -19.9866,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3257,7 +3257,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.747,
+      "rawConfidence": 0.7468,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -3286,9 +3286,9 @@
       "bbozPrice": 20.34,
       "intervalReturnPct": 0.197,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 399.6974,
-      "portfolioValueAfter": 398.883,
-      "cumulativeReturnPct": -20.2234,
+      "portfolioValueBefore": 400.067,
+      "portfolioValueAfter": 399.2519,
+      "cumulativeReturnPct": -20.1496,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3326,9 +3326,9 @@
       "bbozPrice": 20.72,
       "intervalReturnPct": 1.8682,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 398.883,
-      "portfolioValueAfter": 406.3351,
-      "cumulativeReturnPct": -18.733,
+      "portfolioValueBefore": 399.2519,
+      "portfolioValueAfter": 406.7108,
+      "cumulativeReturnPct": -18.6578,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3366,9 +3366,9 @@
       "bbozPrice": 21.78,
       "intervalReturnPct": 5.1158,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 406.3351,
-      "portfolioValueAfter": 427.1225,
-      "cumulativeReturnPct": -14.5755,
+      "portfolioValueBefore": 406.7108,
+      "portfolioValueAfter": 427.5175,
+      "cumulativeReturnPct": -14.4965,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3406,9 +3406,9 @@
       "bbozPrice": 22.05,
       "intervalReturnPct": 1.2397,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 427.1225,
-      "portfolioValueAfter": 432.4174,
-      "cumulativeReturnPct": -13.5165,
+      "portfolioValueBefore": 427.5175,
+      "portfolioValueAfter": 432.8173,
+      "cumulativeReturnPct": -13.4365,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3446,9 +3446,9 @@
       "bbozPrice": 21.82,
       "intervalReturnPct": -1.0431,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 432.4174,
-      "portfolioValueAfter": 427.907,
-      "cumulativeReturnPct": -14.4186,
+      "portfolioValueBefore": 432.8173,
+      "portfolioValueAfter": 428.3026,
+      "cumulativeReturnPct": -14.3395,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3486,9 +3486,9 @@
       "bbozPrice": 21.68,
       "intervalReturnPct": -0.6416,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 427.907,
-      "portfolioValueAfter": 425.1615,
-      "cumulativeReturnPct": -14.9677,
+      "portfolioValueBefore": 428.3026,
+      "portfolioValueAfter": 425.5546,
+      "cumulativeReturnPct": -14.8891,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3526,9 +3526,9 @@
       "bbozPrice": 22.23,
       "intervalReturnPct": -2.5937,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 425.1615,
-      "portfolioValueAfter": 412.4773,
-      "cumulativeReturnPct": -17.5045,
+      "portfolioValueBefore": 425.5546,
+      "portfolioValueAfter": 412.8587,
+      "cumulativeReturnPct": -17.4283,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3566,9 +3566,9 @@
       "bbozPrice": 22.17,
       "intervalReturnPct": -0.2699,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 412.4773,
-      "portfolioValueAfter": 409.7186,
-      "cumulativeReturnPct": -18.0563,
+      "portfolioValueBefore": 412.8587,
+      "portfolioValueAfter": 410.0974,
+      "cumulativeReturnPct": -17.9805,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3606,9 +3606,9 @@
       "bbozPrice": 22.21,
       "intervalReturnPct": 0.1804,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 409.7186,
-      "portfolioValueAfter": 410.4578,
-      "cumulativeReturnPct": -17.9084,
+      "portfolioValueBefore": 410.0974,
+      "portfolioValueAfter": 410.8373,
+      "cumulativeReturnPct": -17.8325,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3646,9 +3646,9 @@
       "bbozPrice": 21.91,
       "intervalReturnPct": -1.3507,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 410.4578,
-      "portfolioValueAfter": 404.9136,
-      "cumulativeReturnPct": -19.0173,
+      "portfolioValueBefore": 410.8373,
+      "portfolioValueAfter": 405.288,
+      "cumulativeReturnPct": -18.9424,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3686,9 +3686,9 @@
       "bbozPrice": 22.03,
       "intervalReturnPct": -0.7108,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 404.9136,
-      "portfolioValueAfter": 400.4272,
-      "cumulativeReturnPct": -19.9146,
+      "portfolioValueBefore": 405.288,
+      "portfolioValueAfter": 400.7974,
+      "cumulativeReturnPct": -19.8405,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3697,7 +3697,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5995,
+      "rawConfidence": 0.5682,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -3726,9 +3726,9 @@
       "bbozPrice": 21.66,
       "intervalReturnPct": 1.976,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 400.4272,
-      "portfolioValueAfter": 408.3394,
-      "cumulativeReturnPct": -18.3321,
+      "portfolioValueBefore": 400.7974,
+      "portfolioValueAfter": 408.717,
+      "cumulativeReturnPct": -18.2566,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3766,9 +3766,9 @@
       "bbozPrice": 21.52,
       "intervalReturnPct": 0.5616,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 408.3394,
-      "portfolioValueAfter": 410.6328,
-      "cumulativeReturnPct": -17.8734,
+      "portfolioValueBefore": 408.717,
+      "portfolioValueAfter": 411.0125,
+      "cumulativeReturnPct": -17.7975,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3806,9 +3806,9 @@
       "bbozPrice": 21.65,
       "intervalReturnPct": -0.4468,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 410.6328,
-      "portfolioValueAfter": 408.7981,
-      "cumulativeReturnPct": -18.2404,
+      "portfolioValueBefore": 411.0125,
+      "portfolioValueAfter": 409.1761,
+      "cumulativeReturnPct": -18.1648,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3846,9 +3846,9 @@
       "bbozPrice": 21.74,
       "intervalReturnPct": 0.4157,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 408.7981,
-      "portfolioValueAfter": 408.8555,
-      "cumulativeReturnPct": -18.2289,
+      "portfolioValueBefore": 409.1761,
+      "portfolioValueAfter": 409.2336,
+      "cumulativeReturnPct": -18.1533,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3886,9 +3886,9 @@
       "bbozPrice": 21.48,
       "intervalReturnPct": 1.41,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 408.8555,
-      "portfolioValueAfter": 412.9621,
-      "cumulativeReturnPct": -17.4076,
+      "portfolioValueBefore": 409.2336,
+      "portfolioValueAfter": 413.3439,
+      "cumulativeReturnPct": -17.3312,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3926,9 +3926,9 @@
       "bbozPrice": 21.1,
       "intervalReturnPct": 1.7798,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 412.9621,
-      "portfolioValueAfter": 420.3118,
-      "cumulativeReturnPct": -15.9376,
+      "portfolioValueBefore": 413.3439,
+      "portfolioValueAfter": 420.7004,
+      "cumulativeReturnPct": -15.8599,
       "priceSource": "intraday_14:00"
     },
     {
@@ -3966,9 +3966,9 @@
       "bbozPrice": 21.3,
       "intervalReturnPct": -0.8197,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 420.3118,
-      "portfolioValueAfter": 416.8666,
-      "cumulativeReturnPct": -16.6267,
+      "portfolioValueBefore": 420.7004,
+      "portfolioValueAfter": 417.2521,
+      "cumulativeReturnPct": -16.5496,
       "priceSource": "intraday_14:00"
     },
     {
@@ -4006,9 +4006,9 @@
       "bbozPrice": 20.69,
       "intervalReturnPct": 2.6171,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 416.8666,
-      "portfolioValueAfter": 427.7763,
-      "cumulativeReturnPct": -14.4447,
+      "portfolioValueBefore": 417.2521,
+      "portfolioValueAfter": 428.1719,
+      "cumulativeReturnPct": -14.3656,
       "priceSource": "intraday_14:00"
     },
     {
@@ -4017,7 +4017,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.7108,
+      "rawConfidence": 0.7106,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -4046,9 +4046,9 @@
       "bbozPrice": 19.84,
       "intervalReturnPct": -4.1083,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 427.7763,
-      "portfolioValueAfter": 408.5613,
-      "cumulativeReturnPct": -18.2877,
+      "portfolioValueBefore": 428.1719,
+      "portfolioValueAfter": 408.9391,
+      "cumulativeReturnPct": -18.2122,
       "priceSource": "intraday_14:00"
     },
     {
@@ -4057,7 +4057,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.5238,
+      "rawConfidence": 0.5226,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -4086,9 +4086,9 @@
       "bbozPrice": 20.12,
       "intervalReturnPct": 1.4113,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 408.5613,
-      "portfolioValueAfter": 414.3273,
-      "cumulativeReturnPct": -17.1345,
+      "portfolioValueBefore": 408.9391,
+      "portfolioValueAfter": 414.7104,
+      "cumulativeReturnPct": -17.0579,
       "priceSource": "intraday_14:00"
     },
     {
@@ -4097,7 +4097,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.708,
+      "rawConfidence": 0.7081,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -4126,9 +4126,9 @@
       "bbozPrice": 21.18,
       "intervalReturnPct": 5.2684,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 414.3273,
-      "portfolioValueAfter": 436.1557,
-      "cumulativeReturnPct": -12.7689,
+      "portfolioValueBefore": 414.7104,
+      "portfolioValueAfter": 436.559,
+      "cumulativeReturnPct": -12.6882,
       "priceSource": "intraday_14:00"
     },
     {
@@ -4166,9 +4166,9 @@
       "bbozPrice": 22.72,
       "intervalReturnPct": 7.271,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 436.1557,
-      "portfolioValueAfter": 467.8686,
-      "cumulativeReturnPct": -6.4263,
+      "portfolioValueBefore": 436.559,
+      "portfolioValueAfter": 468.3012,
+      "cumulativeReturnPct": -6.3398,
       "priceSource": "intraday_14:00"
     },
     {
@@ -4206,9 +4206,9 @@
       "bbozPrice": 22.11,
       "intervalReturnPct": -2.6849,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 467.8686,
-      "portfolioValueAfter": 455.307,
-      "cumulativeReturnPct": -8.9386,
+      "portfolioValueBefore": 468.3012,
+      "portfolioValueAfter": 455.728,
+      "cumulativeReturnPct": -8.8544,
       "priceSource": "intraday_14:00"
     },
     {
@@ -4217,7 +4217,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.4022,
+      "rawConfidence": 0.4021,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -4246,9 +4246,9 @@
       "bbozPrice": 21.35,
       "intervalReturnPct": -3.4374,
       "spreadCostPct": 0.0,
-      "portfolioValueBefore": 455.307,
-      "portfolioValueAfter": 439.6565,
-      "cumulativeReturnPct": -12.0687,
+      "portfolioValueBefore": 455.728,
+      "portfolioValueAfter": 440.063,
+      "cumulativeReturnPct": -11.9874,
       "priceSource": "intraday_14:00"
     },
     {
@@ -4286,9 +4286,9 @@
       "bbozPrice": 20.25,
       "intervalReturnPct": 4.4011,
       "spreadCostPct": 0.4,
-      "portfolioValueBefore": 439.6565,
-      "portfolioValueAfter": 457.1702,
-      "cumulativeReturnPct": -8.566,
+      "portfolioValueBefore": 440.063,
+      "portfolioValueAfter": 457.5929,
+      "cumulativeReturnPct": -8.4814,
       "priceSource": "intraday_14:00"
     }
   ],
@@ -4615,8 +4615,8 @@
     },
     {
       "date": "2026-07-14",
-      "portfolioValue": 426.6412,
-      "cumulativeProfit": -73.3588
+      "portfolioValue": 427.7283,
+      "cumulativeProfit": -72.2717
     },
     {
       "date": "2026-07-17",
@@ -4625,198 +4625,198 @@
     },
     {
       "date": "2026-07-21",
-      "portfolioValue": 421.0116,
-      "cumulativeProfit": -78.9884
+      "portfolioValue": 421.4009,
+      "cumulativeProfit": -78.5991
     },
     {
       "date": "2026-07-24",
-      "portfolioValue": 424.7218,
-      "cumulativeProfit": -75.2782
+      "portfolioValue": 425.1145,
+      "cumulativeProfit": -74.8855
     },
     {
       "date": "2026-07-28",
-      "portfolioValue": 406.7565,
-      "cumulativeProfit": -93.2435
+      "portfolioValue": 407.1327,
+      "cumulativeProfit": -92.8673
     },
     {
       "date": "2026-07-31",
-      "portfolioValue": 409.5668,
-      "cumulativeProfit": -90.4332
+      "portfolioValue": 409.9455,
+      "cumulativeProfit": -90.0545
     },
     {
       "date": "2026-08-04",
-      "portfolioValue": 423.5445,
-      "cumulativeProfit": -76.4555
+      "portfolioValue": 423.9361,
+      "cumulativeProfit": -76.0639
     },
     {
       "date": "2026-08-07",
-      "portfolioValue": 436.3019,
-      "cumulativeProfit": -63.6981
+      "portfolioValue": 436.7053,
+      "cumulativeProfit": -63.2947
     },
     {
       "date": "2026-08-11",
-      "portfolioValue": 435.969,
-      "cumulativeProfit": -64.031
+      "portfolioValue": 436.3722,
+      "cumulativeProfit": -63.6278
     },
     {
       "date": "2026-08-14",
-      "portfolioValue": 419.329,
-      "cumulativeProfit": -80.671
+      "portfolioValue": 419.7167,
+      "cumulativeProfit": -80.2833
     },
     {
       "date": "2026-08-18",
-      "portfolioValue": 419.935,
-      "cumulativeProfit": -80.065
+      "portfolioValue": 420.3233,
+      "cumulativeProfit": -79.6767
     },
     {
       "date": "2026-08-21",
-      "portfolioValue": 421.3881,
-      "cumulativeProfit": -78.6119
+      "portfolioValue": 421.7777,
+      "cumulativeProfit": -78.2223
     },
     {
       "date": "2026-08-25",
-      "portfolioValue": 410.8015,
-      "cumulativeProfit": -89.1985
+      "portfolioValue": 411.1814,
+      "cumulativeProfit": -88.8186
     },
     {
       "date": "2026-08-28",
-      "portfolioValue": 402.036,
-      "cumulativeProfit": -97.964
+      "portfolioValue": 402.4078,
+      "cumulativeProfit": -97.5922
     },
     {
       "date": "2026-09-01",
-      "portfolioValue": 399.6974,
-      "cumulativeProfit": -100.3026
+      "portfolioValue": 400.067,
+      "cumulativeProfit": -99.933
     },
     {
       "date": "2026-09-04",
-      "portfolioValue": 398.883,
-      "cumulativeProfit": -101.117
+      "portfolioValue": 399.2519,
+      "cumulativeProfit": -100.7481
     },
     {
       "date": "2026-09-08",
-      "portfolioValue": 406.3351,
-      "cumulativeProfit": -93.6649
+      "portfolioValue": 406.7108,
+      "cumulativeProfit": -93.2892
     },
     {
       "date": "2026-09-11",
-      "portfolioValue": 427.1225,
-      "cumulativeProfit": -72.8775
+      "portfolioValue": 427.5175,
+      "cumulativeProfit": -72.4825
     },
     {
       "date": "2026-09-15",
-      "portfolioValue": 432.4174,
-      "cumulativeProfit": -67.5826
+      "portfolioValue": 432.8173,
+      "cumulativeProfit": -67.1827
     },
     {
       "date": "2026-09-18",
-      "portfolioValue": 427.907,
-      "cumulativeProfit": -72.093
+      "portfolioValue": 428.3026,
+      "cumulativeProfit": -71.6974
     },
     {
       "date": "2026-09-22",
-      "portfolioValue": 425.1615,
-      "cumulativeProfit": -74.8385
+      "portfolioValue": 425.5546,
+      "cumulativeProfit": -74.4454
     },
     {
       "date": "2026-09-25",
-      "portfolioValue": 412.4773,
-      "cumulativeProfit": -87.5227
+      "portfolioValue": 412.8587,
+      "cumulativeProfit": -87.1413
     },
     {
       "date": "2026-09-29",
-      "portfolioValue": 409.7186,
-      "cumulativeProfit": -90.2814
+      "portfolioValue": 410.0974,
+      "cumulativeProfit": -89.9026
     },
     {
       "date": "2026-10-02",
-      "portfolioValue": 410.4578,
-      "cumulativeProfit": -89.5422
+      "portfolioValue": 410.8373,
+      "cumulativeProfit": -89.1627
     },
     {
       "date": "2026-10-06",
-      "portfolioValue": 404.9136,
-      "cumulativeProfit": -95.0864
+      "portfolioValue": 405.288,
+      "cumulativeProfit": -94.712
     },
     {
       "date": "2026-10-09",
-      "portfolioValue": 400.4272,
-      "cumulativeProfit": -99.5728
+      "portfolioValue": 400.7974,
+      "cumulativeProfit": -99.2026
     },
     {
       "date": "2026-10-13",
-      "portfolioValue": 408.3394,
-      "cumulativeProfit": -91.6606
+      "portfolioValue": 408.717,
+      "cumulativeProfit": -91.283
     },
     {
       "date": "2026-10-16",
-      "portfolioValue": 410.6328,
-      "cumulativeProfit": -89.3672
+      "portfolioValue": 411.0125,
+      "cumulativeProfit": -88.9875
     },
     {
       "date": "2026-10-20",
-      "portfolioValue": 408.7981,
-      "cumulativeProfit": -91.2019
+      "portfolioValue": 409.1761,
+      "cumulativeProfit": -90.8239
     },
     {
       "date": "2026-10-23",
-      "portfolioValue": 408.8555,
-      "cumulativeProfit": -91.1445
+      "portfolioValue": 409.2336,
+      "cumulativeProfit": -90.7664
     },
     {
       "date": "2026-10-27",
-      "portfolioValue": 412.9621,
-      "cumulativeProfit": -87.0379
+      "portfolioValue": 413.3439,
+      "cumulativeProfit": -86.6561
     },
     {
       "date": "2026-10-30",
-      "portfolioValue": 420.3118,
-      "cumulativeProfit": -79.6882
+      "portfolioValue": 420.7004,
+      "cumulativeProfit": -79.2996
     },
     {
       "date": "2026-11-03",
-      "portfolioValue": 416.8666,
-      "cumulativeProfit": -83.1334
+      "portfolioValue": 417.2521,
+      "cumulativeProfit": -82.7479
     },
     {
       "date": "2026-11-06",
-      "portfolioValue": 427.7763,
-      "cumulativeProfit": -72.2237
+      "portfolioValue": 428.1719,
+      "cumulativeProfit": -71.8281
     },
     {
       "date": "2026-11-10",
-      "portfolioValue": 408.5613,
-      "cumulativeProfit": -91.4387
+      "portfolioValue": 408.9391,
+      "cumulativeProfit": -91.0609
     },
     {
       "date": "2026-11-13",
-      "portfolioValue": 414.3273,
-      "cumulativeProfit": -85.6727
+      "portfolioValue": 414.7104,
+      "cumulativeProfit": -85.2896
     },
     {
       "date": "2026-11-17",
-      "portfolioValue": 436.1557,
-      "cumulativeProfit": -63.8443
+      "portfolioValue": 436.559,
+      "cumulativeProfit": -63.441
     },
     {
       "date": "2026-11-20",
-      "portfolioValue": 467.8686,
-      "cumulativeProfit": -32.1314
+      "portfolioValue": 468.3012,
+      "cumulativeProfit": -31.6988
     },
     {
       "date": "2026-11-24",
-      "portfolioValue": 455.307,
-      "cumulativeProfit": -44.693
+      "portfolioValue": 455.728,
+      "cumulativeProfit": -44.272
     },
     {
       "date": "2026-11-27",
-      "portfolioValue": 439.6565,
-      "cumulativeProfit": -60.3435
+      "portfolioValue": 440.063,
+      "cumulativeProfit": -59.937
     },
     {
       "date": "2026-12-01",
-      "portfolioValue": 457.1702,
-      "cumulativeProfit": -42.8298
+      "portfolioValue": 457.5929,
+      "cumulativeProfit": -42.4071
     }
   ],
   "validation": {
@@ -4826,13 +4826,13 @@
         "startDate": "2025-11-25",
         "endDate": "2026-12-01",
         "initialCapital": 500.0,
-        "currentValue": 457.17,
-        "totalReturnPct": -8.566,
+        "currentValue": 457.59,
+        "totalReturnPct": -8.4814,
         "totalTrades": 104,
-        "wins": 49,
-        "losses": 55,
+        "wins": 50,
+        "losses": 54,
         "cashSessions": 0,
-        "winRatePct": 47.12,
+        "winRatePct": 48.08,
         "currentStreak": {
           "type": "W",
           "length": 1
@@ -4840,26 +4840,26 @@
         "assetBreakdown": {
           "GEAR": {
             "trades": 47,
-            "wins": 20,
-            "losses": 27,
-            "winRatePct": 42.55,
-            "dollarPnl": 2.933,
-            "contributionPct": -6.85
+            "wins": 21,
+            "losses": 26,
+            "winRatePct": 44.68,
+            "dollarPnl": 2.9598,
+            "contributionPct": -6.98
           },
           "BBOZ": {
             "trades": 57,
             "wins": 29,
             "losses": 28,
             "winRatePct": 50.88,
-            "dollarPnl": -45.7628,
-            "contributionPct": 106.85
+            "dollarPnl": -45.3669,
+            "contributionPct": 106.98
           }
         },
         "buyHoldGearReturnPct": 10.8876,
         "beatBuyHoldGear": false,
-        "buyHoldAxjoReturnPct": 5.4024,
+        "buyHoldAxjoReturnPct": 4.5918,
         "beatBuyHoldAxjo": false,
-        "sharpeRatio": -0.237,
+        "sharpeRatio": -0.233,
         "maxDrawdownPct": 21.48
       },
       {
@@ -5152,13 +5152,13 @@
     ],
     "summary": {
       "windowsEvaluated": 8,
-      "meanWinRatePct": 49.12,
-      "stdDevWinRatePct": 4.59,
-      "meanTotalReturnPct": -6.88,
+      "meanWinRatePct": 49.24,
+      "stdDevWinRatePct": 4.55,
+      "meanTotalReturnPct": -6.87,
       "stdDevTotalReturnPct": 17.94,
       "meanBuyHoldGearReturnPct": 13.7,
       "windowsBeatingBuyHoldGear": 4,
-      "meanBuyHoldAxjoReturnPct": 6.98,
+      "meanBuyHoldAxjoReturnPct": 6.88,
       "windowsBeatingBuyHoldAxjo": 3,
       "meanSharpeRatio": -0.217,
       "meanMaxDrawdownPct": 30.25,
