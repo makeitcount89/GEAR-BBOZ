@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:19:17.318003+10:30",
+  "generatedAt": "2026-12-05T00:27:30.431238+10:30",
   "meta": {
     "strategy": "Bi-weekly rolling GMMA k-NN (GEAR/BBOZ) with rule-based confirmation filters",
     "tickers": {
