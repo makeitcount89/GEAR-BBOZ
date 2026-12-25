@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:37:37.278280+10:30",
+  "generatedAt": "2026-12-25T21:35:38.422118+10:30",
   "meta": {
     "strategy": "Bi-weekly rolling GMMA k-NN (GEAR/BBOZ) with rule-based confirmation filters",
     "tickers": {
@@ -297,7 +297,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.6161,
+      "rawConfidence": 0.6224,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -337,7 +337,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.7395,
+      "rawConfidence": 0.7388,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -457,7 +457,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.6177,
+      "rawConfidence": 0.617,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -657,7 +657,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.5726,
+      "rawConfidence": 0.564,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -697,7 +697,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5581,
+      "rawConfidence": 0.5605,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -977,7 +977,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.618,
+      "rawConfidence": 0.6182,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -1576,8 +1576,8 @@
       "realizationDate": "2026-05-01",
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
-      "rawPrediction": "CASH",
-      "rawConfidence": 0.3423,
+      "rawPrediction": "GEAR",
+      "rawConfidence": 0.3365,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -1937,7 +1937,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.3716,
+      "rawConfidence": 0.3717,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -2017,7 +2017,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5496,
+      "rawConfidence": 0.5484,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -2057,7 +2057,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.6413,
+      "rawConfidence": 0.639,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -2137,7 +2137,7 @@
       "allocatedAsset": "GEAR",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5074,
+      "rawConfidence": 0.5072,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2217,7 +2217,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.697,
+      "rawConfidence": 0.695,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2297,7 +2297,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.5945,
+      "rawConfidence": 0.5982,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2537,7 +2537,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.4176,
+      "rawConfidence": 0.4171,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2577,7 +2577,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.7824,
+      "rawConfidence": 0.7897,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -2817,7 +2817,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.4921,
+      "rawConfidence": 0.4922,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -3017,7 +3017,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "CASH",
-      "rawConfidence": 0.7475,
+      "rawConfidence": 0.7476,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -3137,7 +3137,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.7486,
+      "rawConfidence": 0.7487,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -3456,8 +3456,8 @@
       "realizationDate": "2026-10-13",
       "allocatedAsset": "GEAR",
       "action": "HOLD",
-      "rawPrediction": "CASH",
-      "rawConfidence": 0.6055,
+      "rawPrediction": "GEAR",
+      "rawConfidence": 0.5848,
       "filters": {
         "trendAlignment": {
           "pass": true,
@@ -3777,7 +3777,7 @@
       "allocatedAsset": "BBOZ",
       "action": "FLIP",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.7119,
+      "rawConfidence": 0.7123,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -3817,7 +3817,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "BBOZ",
-      "rawConfidence": 0.5284,
+      "rawConfidence": 0.5299,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -3857,7 +3857,7 @@
       "allocatedAsset": "BBOZ",
       "action": "HOLD",
       "rawPrediction": "GEAR",
-      "rawConfidence": 0.7076,
+      "rawConfidence": 0.7074,
       "filters": {
         "trendAlignment": {
           "pass": false,
@@ -4908,8 +4908,8 @@
         "startDate": "2023-12-01",
         "endDate": "2024-12-10",
         "initialCapital": 500.0,
-        "currentValue": 455.35,
-        "totalReturnPct": -8.9299,
+        "currentValue": 448.0,
+        "totalReturnPct": -10.4008,
         "totalTrades": 104,
         "wins": 45,
         "losses": 59,
@@ -4925,24 +4925,24 @@
             "wins": 34,
             "losses": 30,
             "winRatePct": 53.12,
-            "dollarPnl": 73.024,
-            "contributionPct": -163.55
+            "dollarPnl": 74.6181,
+            "contributionPct": -143.49
           },
           "BBOZ": {
             "trades": 40,
             "wins": 11,
             "losses": 29,
             "winRatePct": 27.5,
-            "dollarPnl": -117.6735,
-            "contributionPct": 263.55
+            "dollarPnl": -126.6221,
+            "contributionPct": 243.49
           }
         },
         "buyHoldGearReturnPct": 42.5278,
         "beatBuyHoldGear": false,
         "buyHoldAxjoReturnPct": 18.6592,
         "beatBuyHoldAxjo": false,
-        "sharpeRatio": -0.266,
-        "maxDrawdownPct": 25.87
+        "sharpeRatio": -0.331,
+        "maxDrawdownPct": 27.06
       },
       {
         "windowIndex": 3,
@@ -5110,58 +5110,58 @@
       },
       {
         "windowIndex": 7,
-        "startDate": "2019-01-18",
+        "startDate": "2019-01-22",
         "endDate": "2019-11-01",
         "initialCapital": 500.0,
-        "currentValue": 371.78,
-        "totalReturnPct": -25.6435,
-        "totalTrades": 81,
+        "currentValue": 374.39,
+        "totalReturnPct": -25.1219,
+        "totalTrades": 80,
         "wins": 40,
-        "losses": 41,
+        "losses": 40,
         "cashSessions": 0,
-        "winRatePct": 49.38,
+        "winRatePct": 50.0,
         "currentStreak": {
           "type": "L",
           "length": 1
         },
         "assetBreakdown": {
           "GEAR": {
-            "trades": 55,
+            "trades": 54,
             "wins": 33,
-            "losses": 22,
-            "winRatePct": 60.0,
-            "dollarPnl": 16.2463,
-            "contributionPct": -12.67
+            "losses": 21,
+            "winRatePct": 61.11,
+            "dollarPnl": 19.8675,
+            "contributionPct": -15.82
           },
           "BBOZ": {
             "trades": 26,
             "wins": 7,
             "losses": 19,
             "winRatePct": 26.92,
-            "dollarPnl": -144.4636,
-            "contributionPct": 112.67
+            "dollarPnl": -145.4771,
+            "contributionPct": 115.82
           }
         },
-        "buyHoldGearReturnPct": 31.3433,
+        "buyHoldGearReturnPct": 32.2645,
         "beatBuyHoldGear": false,
-        "buyHoldAxjoReturnPct": 13.4278,
+        "buyHoldAxjoReturnPct": 13.8305,
         "beatBuyHoldAxjo": false,
-        "sharpeRatio": -1.282,
+        "sharpeRatio": -1.258,
         "maxDrawdownPct": 27.14
       }
     ],
     "summary": {
       "windowsEvaluated": 8,
-      "meanWinRatePct": 48.96,
-      "stdDevWinRatePct": 5.33,
-      "meanTotalReturnPct": -6.41,
-      "stdDevTotalReturnPct": 18.16,
-      "meanBuyHoldGearReturnPct": 11.06,
+      "meanWinRatePct": 49.04,
+      "stdDevWinRatePct": 5.34,
+      "meanTotalReturnPct": -6.53,
+      "stdDevTotalReturnPct": 18.12,
+      "meanBuyHoldGearReturnPct": 11.18,
       "windowsBeatingBuyHoldGear": 4,
-      "meanBuyHoldAxjoReturnPct": 5.81,
+      "meanBuyHoldAxjoReturnPct": 5.86,
       "windowsBeatingBuyHoldAxjo": 3,
-      "meanSharpeRatio": -0.266,
-      "meanMaxDrawdownPct": 30.01,
+      "meanSharpeRatio": -0.271,
+      "meanMaxDrawdownPct": 30.16,
       "worstMaxDrawdownPct": 45.45
     }
   }
